@@ -30,3 +30,6 @@ This portfolio is based on the information in the supplied CV. No project URLs o
 - Software Testing & QA (training experience)
 
 Before publishing, add your real GitHub profile URL and any project repository/demo links you want visitors to access. The diabetes project is presented for educational purposes only, not medical diagnosis.
+
+## Presentation
+`matrouh-presentation.html` contains a 10-slide Arabic presentation for the proposed Matrouh Smart Services project. Open it directly or use the project card link in `index.html`.

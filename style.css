@@ -21,3 +21,4 @@
 .mvc-flow { display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:20px;color:#c8c0f1;font-size:10px; }
 .mvc-flow span { padding:6px 8px;border-radius:7px;background:rgba(174,154,255,.13); }
 .mvc-flow i { color:#9d8be5;font-style:normal; }
+.project-foot a { width:100%; display:flex; align-items:center; justify-content:space-between; }
